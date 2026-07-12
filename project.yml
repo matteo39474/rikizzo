@@ -1,0 +1,19 @@
+name: Rikazzo
+options:
+  bundleIdPrefix: com.gianluca
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Rikazzo:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    info:
+      path: Sources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gianluca.rikazzo
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
